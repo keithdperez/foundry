@@ -115,3 +115,13 @@ Checklist to ship v0.1: privacy policy URL, support URL, screenshots, age rating
 1. v0.1: markdown store, bundled BSB + KJV/WEB SQLite, STEPBible interlinear, no accounts, no IAP.
 2. Pre-monetization: contact Crossway (ESV) and Lifeway (CSB) for commercial terms; add StoreKit 2 subscription; EU trader info.
 3. Later: GRDB FTS5 index, iCloud Drive vault, optional Obsidian vault folder picker.
+
+## Addendum (Dec 2026): preferred translations — CSB, NKJV, AMP
+
+Keith's personal-usage versions, all commercially licensed (none public domain):
+
+- **CSB** (Holman Bible Publishers / Lifeway): free quotation up to 500 verses with restrictions, but *app distribution* requires a written license from Holman/Lifeway. Contact through lifeway.com permissions.
+- **NKJV** (Thomas Nelson / HarperCollins Christian Publishing): quotation allowed (≤500 verses, visible credit line); bundling full text in an app requires a HarperCollins license agreement.
+- **AMP** (Lockman Foundation / HarperCollins): strictest of the three — quotations limited (≤500 verses, no more than half a book); full-text app inclusion needs Lockman written permission.
+
+Practical implication for v0.1 roadmap: ship with public-domain WEB/BSB at launch, design a TranslationProvider abstraction so CSB/NKJV/AMP drop in via licensed bundles/APIs once agreements are signed. License negotiations belong in the pre-launch checklist, not the v0.1 build. Keep a license-ledger doc recording which translation came from whom and under what terms — App Store review and publisher audits both care.
